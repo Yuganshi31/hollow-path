@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  height: 100vh;
+  overflow: hidden;          /* no scrollbars */
+  background-color: #0d1617; /* matches the dark bottom of BG.png */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+canvas {
+  /* Largest 16:9 box that fits inside the window. */
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto;
+  aspect-ratio: 16 / 9;
+  display: block;
+}
